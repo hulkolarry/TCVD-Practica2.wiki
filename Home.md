@@ -13,7 +13,11 @@ Esta actividad ha sido realizada por **Alejandro Ruiz Plaza** y **Ramón Cotilla
 
 ## Ficheros:
 
-* **code/m2851_PRA2_aruizplaza_rcotillas.rmd:** Fichero que contiene el código de la práctica realizado mediante Notebokks de R en RStudio.
+* **code/m2851_PRA2_aruizplaza_rcotillas.rmd:** Fichero que contiene el código de la práctica realizado en R y Python mediante Noteboks de R en RStudio.
+* **code/logo_blau_uoc.png:** imagen del logo de la UOC, usada en la cabecera del documento que contiene la solución.
+* **code/M2.851-PRA-header.html:** Fichero html que se utiliza para generar la cabecera del documento que contiene la solución.
+* **code/dfTrain_cat.csv:** Archivo csv que contiene los datos de train.csv limpios categorizados
+* **code/dfTrain_fact.csv:** Archivo csv que contiene los datos de train.csv limpios factorizados
 * **m2851_PRA2_aruizplaza_rcotillas.pdf** Fichero con la solución en formato pdf
 * **m2851_PRA2_aruizplaza_rcotillas.html** Fichero con la solución en formato hmtl
 * **titanic/train.csv** Fichero csv que contiene los datos objeto del estudio de esta práctica
